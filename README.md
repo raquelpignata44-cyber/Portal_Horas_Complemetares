@@ -36,7 +36,7 @@ O projeto utiliza uma tabela hash implementada manualmente para consultar cursos
 
 ## Situação do projeto
 
-A base de dados está desenvolvida. As interfaces definitivas e a integração entre as páginas estão em desenvolvimento pelo grupo.
+A base de dados, as interfaces definitivas e a integração entre as páginas estão desenvolvidas.
 
 ## Observação
 
