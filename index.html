@@ -1,26 +1,73 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
-    <title>Portal de Horas Complementares</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certifly - Acesso</title>
+
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/tema.css">
+
 </head>
 
 <body>
 
-    <header>
-        <img src="imagens/logo_UnDF.jpg" alt="Logo da UnDF" class="logo">
-        <h1>Portal de Horas Complementares</h1>
-    </header>
+    <!-- Fundo Liquid Glass -->
 
-    <main>
-        <p>Portal em desenvolvimento.</p>
+    <div class="fundo" aria-hidden="true">
+        <div class="orbe orbe-1"></div>
+        <div class="orbe orbe-2"></div>
+        <div class="orbe orbe-3"></div>
+    </div>
+
+    <main class="container">
+
+        <h1>Certifly</h1>
+
+        <p class="descricao">
+            Sistema de gerenciamento de horas complementares
+        </p>
+
+        <section class="acessos">
+
+            <div class="cartao glass3d">
+
+                <h2>Estudante</h2>
+
+                <p>
+                    Acesse sua conta para acompanhar suas horas complementares.
+                </p>
+
+                <a href="login.html" class="botao">
+                    Entrar como estudante
+                </a>
+
+                <p class="cadastro">
+                    Ainda não possui conta?
+                    <a href="cadastro.html">Cadastre-se</a>
+                </p>
+
+            </div>
+
+            <div class="cartao glass3d">
+
+                <h2>Coordenador</h2>
+
+                <p>
+                    Acesse o sistema para receber e avaliar solicitações.
+                </p>
+
+                <a href="logincoordenador.html" class="botao">
+                    Entrar como coordenador
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <script src="js/dados.js"></script>
-    <script src="script.js"></script>
-
 </body>
-
 </html>

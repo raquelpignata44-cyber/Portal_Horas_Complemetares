@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO DA PÁGINA */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eef5;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARTÃO LIQUID GLASS */
+
+.container {
+    background: transparent;
+
+    width: 90%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 24px;
+
+    border: 1px solid rgba(255, 255, 255, .25);
+
+    text-align: center;
+}
+
+/* TÍTULOS E TEXTOS */
+
+h1 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.container p {
+    color: rgba(255, 255, 255, .92);
+    margin-bottom: 20px;
+}
+
+/* FORMULÁRIO */
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-bottom: 6px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+
+input,
+select {
+    background: rgba(255, 255, 255, .55);
+    color: #173c65;
+
+    padding: 12px;
+    margin-bottom: 18px;
+
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 10px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+input::placeholder {
+    color: #6b84a3;
+}
+
+/* CAMPOS SELECIONADOS */
+
+input:focus,
+select:focus {
+    background: rgba(255, 255, 255, .8);
+    border-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(47, 125, 225, .45);
+}
+
+select option {
+    background-color: #e9eef5;
+    color: #173c65;
+}
+
+/* LINKS */
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BOTÕES LIQUID GLASS */
+
+button,
+.botao,
+.container > a:last-child:not(.botao) {
+    display: block;
+
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+    padding: 14px;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+button:hover,
+.botao:hover,
+.container > a:last-child:not(.botao):hover {
+    background: rgba(255, 255, 255, .30);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+button:active,
+.botao:active,
+.container > a:last-child:not(.botao):active {
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+/* FOCO PELO TECLADO */
+
+button:focus-visible,
+.botao:focus-visible,
+.container > a:last-child:not(.botao):focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+/* ESPAÇAMENTO DOS BOTÕES */
+
+.botao {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.container > a:last-child:not(.botao) {
+    margin-top: 10px;
+}
+
+/* MENSAGENS */
+
+form #mensagem,
+form #mensagemErro,
+#mensagemErro {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    button,
+    .botao,
+    .container > a:last-child:not(.botao) {
+        transition: none;
+    }
+
+    button:hover,
+    button:active,
+    .botao:hover,
+    .botao:active,
+    .container > a:last-child:not(.botao):hover,
+    .container > a:last-child:not(.botao):active {
+        transform: none;
+    }
+}

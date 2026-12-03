@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certifly - Painel do Coordenador</title>
+
+    <link rel="stylesheet" href="css/coordenador.css">
+    <link rel="stylesheet" href="css/tema.css">
+
+</head>
+
+<body>
+
+    <!-- Fundo Liquid Glass -->
+
+    <div class="fundo" aria-hidden="true">
+        <div class="orbe orbe-1"></div>
+        <div class="orbe orbe-2"></div>
+        <div class="orbe orbe-3"></div>
+    </div>
+
+    <!-- Cabeçalho -->
+
+    <header class="cabecalho glass3d">
+
+        <h1>Certifly</h1>
+
+        <a href="index.html">Sair</a>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Apresentação do painel -->
+
+        <section class="boas-vindas">
+
+            <h2>Painel do Coordenador</h2>
+
+            <p>
+                Gerencie e avalie as solicitações de horas
+                complementares dos estudantes.
+            </p>
+
+        </section>
+
+        <!-- Indicadores -->
+
+        <section class="resumo">
+
+            <div class="cartao glass3d">
+
+                <h3>Solicitações recebidas</h3>
+
+                <p id="totalSolicitacoes">0</p>
+
+            </div>
+
+            <div class="cartao glass3d">
+
+                <h3>Solicitações pendentes</h3>
+
+                <p id="solicitacoesPendentes">0</p>
+
+            </div>
+
+            <div class="cartao glass3d">
+
+                <h3>Solicitações avaliadas</h3>
+
+                <p id="solicitacoesAvaliadas">0</p>
+
+            </div>
+
+        </section>
+
+        <!-- Solicitações dos estudantes -->
+
+        <section class="solicitacoes glass3d">
+
+            <h2>Solicitações dos estudantes</h2>
+
+            <p id="mensagemSolicitacoes">
+                Nenhuma solicitação disponível no momento.
+            </p>
+
+            <div id="listaSolicitacoes"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Janela personalizada de avaliação -->
+
+    <div id="modalAvaliacao" class="modal">
+
+        <div class="modal-conteudo glass3d">
+
+            <h2 id="modalTitulo"></h2>
+
+            <p id="modalDescricao"></p>
+
+            <input
+                type="number"
+                id="modalHoras"
+                placeholder="Informe as horas"
+            >
+
+            <textarea
+                id="modalJustificativa"
+                placeholder="Descreva o motivo da rejeição"
+            ></textarea>
+
+            <p id="modalErro"></p>
+
+            <div class="modal-botoes">
+
+                <button type="button" id="modalCancelar">
+                    Cancelar
+                </button>
+
+                <button type="button" id="modalConfirmar">
+                    Confirmar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Janela personalizada de confirmação -->
+
+    <div id="modalMensagem" class="modal">
+
+        <div class="modal-conteudo glass3d">
+
+            <div id="mensagemIcone"></div>
+
+            <h2 id="mensagemTitulo"></h2>
+
+            <p id="mensagemTexto"></p>
+
+            <button type="button" id="mensagemFechar">
+                Continuar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/coordenador.js"></script>
+
+</body>
+
+</html>

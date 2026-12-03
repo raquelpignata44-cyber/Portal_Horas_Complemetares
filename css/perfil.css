@@ -1,0 +1,313 @@
+/* Remove as margens e espaçamentos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilização geral da página */
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #8b9fbe,
+        #b8c4d9,
+        #c5bddb
+    );
+
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 25px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Cartão principal */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+
+    width: 90%;
+    max-width: 450px;
+    padding: 35px;
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.60);
+
+    box-shadow:
+        0 8px 32px rgba(31, 38, 135, 0.15),
+        inset 0 1px 2px rgba(255, 255, 255, 0.40);
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* Organização do formulário */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Textos dos campos */
+label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Campos de preenchimento */
+input,
+select {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+
+    padding: 12px;
+    margin-bottom: 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 10px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Texto de orientação dos campos */
+input::placeholder {
+    color: #f0f5ff;
+}
+
+/* Efeito ao selecionar um campo */
+input:focus,
+select:focus {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: #ffffff;
+
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.30);
+}
+
+/* Opções dos cursos */
+select option {
+    background-color: #b8c4d9;
+    color: #173c65;
+}
+
+/* Botões com efeito Liquid Glass */
+button {
+    background: linear-gradient(
+        135deg,
+        rgba(100, 139, 218, 0.85),
+        rgba(141, 121, 216, 0.85)
+    );
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    color: #ffffff;
+    padding: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.45),
+        0 4px 15px rgba(0, 0, 0, 0.10);
+
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-3px);
+}
+
+/* Efeito ao clicar */
+button:active {
+    transform: scale(0.97);
+}
+
+/* Parágrafos */
+p {
+    text-align: center;
+    margin-top: 18px;
+    color: #f0f5ff;
+}
+
+/* Links */
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mensagens do sistema */
+#mensagem {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Padronização dos botões */
+.container button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* ======================================= */
+/* PADRONIZAÇÃO VISUAL - LIQUID GLASS       */
+/* ======================================= */
+
+/* CARTÃO PRINCIPAL */
+
+.container.glass3d {
+    background: transparent;
+    border-color: rgba(255, 255, 255, .25);
+}
+
+/* TÍTULOS E TEXTOS */
+
+.container.glass3d h1,
+.container.glass3d h2,
+.container.glass3d label {
+    color: #ffffff;
+}
+
+.container.glass3d p {
+    color: rgba(255, 255, 255, .92);
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+
+.container.glass3d input,
+.container.glass3d select {
+    background: rgba(255, 255, 255, .55);
+    color: #173c65;
+
+    border: 1px solid rgba(255, 255, 255, .8);
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+/* TEXTOS DE ORIENTAÇÃO */
+
+.container.glass3d input::placeholder {
+    color: #6b84a3;
+}
+
+/* CAMPOS SELECIONADOS */
+
+.container.glass3d input:focus,
+.container.glass3d select:focus {
+    background: rgba(255, 255, 255, .8);
+    border-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(47, 125, 225, .45);
+}
+
+/* OPÇÕES DOS CURSOS */
+
+.container.glass3d select option {
+    background-color: #e9eef5;
+    color: #173c65;
+}
+
+/* BOTÕES LIQUID GLASS */
+
+.container.glass3d button {
+    background: rgba(255, 255, 255, .18);
+
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+.container.glass3d button:hover {
+    background: rgba(255, 255, 255, .30);
+
+    filter: none;
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+.container.glass3d button:active {
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+/* FOCO PELO TECLADO */
+
+.container.glass3d button:focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+
+.container.glass3d a {
+    color: #ffffff;
+}
+
+.container.glass3d a:hover {
+    color: #b5f5ef;
+    text-decoration: underline;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .container.glass3d button {
+        transition: none;
+    }
+
+    .container.glass3d button:hover,
+    .container.glass3d button:active {
+        transform: none;
+    }
+}

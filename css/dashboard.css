@@ -1,0 +1,1034 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px 25px;
+    color: #173c65;
+
+    background:
+        radial-gradient(circle at 5% 10%, rgba(75, 145, 235, 0.75), transparent 30%),
+        radial-gradient(circle at 95% 65%, rgba(91, 220, 202, 0.65), transparent 32%),
+        #eaf0f8;
+}
+
+
+/* ESTRUTURA DO PORTAL */
+
+.layout-portal {
+    display: flex;
+    gap: 22px;
+    max-width: 1500px;
+    min-height: 100vh;
+    margin: auto;
+}
+
+.conteudo-principal {
+    flex: 1;
+    min-width: 0;
+    padding: 20px 5px;
+}
+
+
+/* MENU LATERAL */
+
+.menu-lateral {
+    display: flex;
+    flex-direction: column;
+    width: 255px;
+    min-width: 255px;
+    padding: 25px 18px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(35, 55, 80, 0.12);
+}
+
+.logo-portal {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo-portal img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.logo-portal h2 {
+    font-size: 18px;
+    color: #173c65;
+}
+
+.logo-portal span {
+    font-size: 10px;
+    color: #8190a4;
+    letter-spacing: 2px;
+}
+
+
+/* NAVEGAÇÃO */
+
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    border-radius: 12px;
+
+    color: #65758a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.link-menu:hover,
+.link-menu.ativo {
+    background: #e8f1fc;
+    color: #245a9b;
+}
+
+.link-menu span {
+    font-size: 20px;
+}
+
+
+/* PERFIL */
+
+.perfil-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: auto;
+    padding-top: 30px;
+    font-size: 13px;
+    color: #19385c;
+}
+
+.perfil-menu span {
+    color: #8190a4;
+}
+
+.perfil-menu a {
+    margin-top: 10px;
+    color: #245a9b;
+    text-decoration: none;
+}
+
+
+/* DASHBOARD */
+
+.dashbord-aluno {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.dashbord-aluno > h2 {
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 38px;
+}
+
+.dashbord-aluno > p {
+    margin-bottom: 35px;
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* RESUMO DAS HORAS */
+
+.resumo-horas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    min-height: 125px;
+    padding: 25px;
+    border-radius: 22px;
+
+    background: rgba(77, 100, 120, 0.82);
+    color: white;
+    box-shadow: 0 8px 18px rgba(35, 55, 80, 0.20);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.card strong {
+    font-size: 32px;
+}
+
+
+/* PROGRESSO GERAL */
+
+.progresso-geral {
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(77, 100, 120, 0.82);
+    color: white;
+    box-shadow: 0 8px 18px rgba(35, 55, 80, 0.18);
+}
+
+.progresso-geral h3 {
+    margin-bottom: 18px;
+    font-size: 19px;
+}
+
+.progresso-geral > strong {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+
+/* BARRA DE PROGRESSO */
+
+.barra-progresso {
+    width: 100%;
+    height: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.barra-progresso div {
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    background: #6dd8ce;
+    transition: width 0.6s ease;
+}
+
+
+/* MAPA DE PROGRESSO */
+
+.mapa-progresso {
+    width: 100%;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 22px;
+
+    background: rgba(77, 100, 120, 0.84);
+    color: white;
+    text-align: center;
+    box-shadow: 0 10px 22px rgba(35, 55, 80, 0.20);
+}
+
+.mapa-progresso h3 {
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+.mapa-progresso > p {
+    margin-bottom: 25px;
+    color: #e0eaf4;
+    font-size: 14px;
+}
+
+
+/* ESTRUTURA DO MAPA */
+
+.mapa-container {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    height: 300px;
+    margin: auto;
+}
+
+
+/* CÍRCULO CENTRAL */
+
+.progresso-circular {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 160px;
+    height: 160px;
+    border: 5px solid #42c4df;
+    border-radius: 50%;
+
+    background: #eaf0f8;
+    color: #263b62;
+    transform: translateY(-50%);
+    box-shadow: 0 0 18px rgba(109, 216, 206, 0.55);
+}
+
+.progresso-circular span {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.progresso-circular strong {
+    margin: 7px 0;
+    font-size: 32px;
+}
+
+.progresso-circular small {
+    font-size: 11px;
+}
+
+
+/* LINHAS DO MAPA */
+
+.conexoes-mapa {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.conexoes-mapa path {
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.conexoes-mapa path:nth-child(1) {
+    stroke: #173c65;
+}
+
+.conexoes-mapa path:nth-child(2) {
+    stroke: #173c65;
+}
+
+.conexoes-mapa path:nth-child(3) {
+    stroke: #173c65;
+}
+
+
+/* CATEGORIAS DO MAPA */
+
+.categorias-mapa {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 58%;
+    height: 85%;
+    transform: translateY(-50%);
+}
+
+
+/* CÁPSULAS */
+
+.capsula {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 75px;
+    padding: 10px 15px;
+    border: 2px solid;
+    border-radius: 50px;
+
+    background: #2d4058;
+    transition: 0.3s;
+}
+
+.capsula:hover {
+    transform: translateX(5px);
+}
+
+.capsula h3 {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.capsula strong {
+    color: white;
+    font-size: 16px;
+}
+
+.capsula small {
+    color: #d2deeb;
+    font-size: 11px;
+}
+
+
+/* CORES DAS CATEGORIAS */
+
+.ensino {
+    border-color: #42c4df;
+    box-shadow: 0 0 12px rgba(165, 216, 63, 0.25);
+}
+
+.ensino h3 {
+    color: #42c4df;
+}
+
+.pesquisa {
+    border-color: #42c4df;
+    box-shadow: 0 0 12px rgba(53, 201, 173, 0.25);
+}
+
+.pesquisa h3 {
+    color: #42c4df;
+}
+
+.extensao {
+    border-color: #42c4df;
+    box-shadow: 0 0 12px rgba(66, 196, 223, 0.25);
+}
+
+.extensao h3 {
+    color: #42c4df;
+}
+
+
+/* LEGENDA DO MAPA */
+
+.legenda-mapa {
+    margin-top: 25px;
+    color: #e0eaf4;
+    font-size: 12px;
+}
+
+
+/* ENVIO DE CERTIFICADO */
+
+.envio-certificado {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.12);
+    text-align: left;
+}
+
+.envio-certificado label,
+.envio-certificado input,
+.envio-certificado select,
+.envio-certificado textarea {
+    display: block;
+    margin-top: 10px;
+}
+
+.envio-certificado input,
+.envio-certificado select,
+.envio-certificado textarea {
+    max-width: 100%;
+    padding: 8px;
+}
+
+.envio-certificado button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+
+/* TABLETS E CELULARES */
+
+@media (max-width: 750px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    .layout-portal {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .navegacao {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .perfil-menu {
+        margin-top: 20px;
+    }
+
+    .dashbord-aluno > h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .card strong {
+        font-size: 25px;
+    }
+}
+
+/* MAPA EM TELAS PEQUENAS */
+
+@media (max-width: 600px) {
+
+    .mapa-progresso {
+        overflow-x: auto;
+    }
+
+    .mapa-container {
+        min-width: 500px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .progresso-circular {
+        width: 125px;
+        height: 125px;
+    }
+
+    .progresso-circular strong {
+        font-size: 25px;
+    }
+
+    .capsula {
+        min-height: 65px;
+        padding: 7px;
+    }
+
+    .capsula h3 {
+        font-size: 12px;
+    }
+}
+/* RESUMO EM CELULARES */
+
+@media (max-width: 420px) {
+
+    .resumo-horas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ======================================= */
+/* PADRONIZAÇÃO VISUAL - LIQUID GLASS       */
+/* ======================================= */
+
+/* Título e subtítulo do dashboard */
+
+.dashbord-aluno > h2 {
+    color: #173c65;
+}
+
+.dashbord-aluno > p {
+    color: #3f5a7a;
+}
+
+
+/* MENU LATERAL */
+
+.menu-lateral.glass3d {
+    background: transparent;
+}
+
+.logo-portal h2 {
+    color: #ffffff;
+}
+
+.logo-portal span {
+    color: rgba(255, 255, 255, .82);
+}
+
+
+/* LINKS DO MENU */
+
+.link-menu {
+    color: #ffffff;
+    background: transparent;
+    transition: background .25s, box-shadow .25s;
+}
+
+.link-menu:hover,
+.link-menu.ativo {
+    background: rgba(255, 255, 255, .18);
+    color: #ffffff;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, .25),
+        0 4px 12px rgba(23, 60, 101, .10);
+}
+
+
+/* PERFIL NO MENU LATERAL */
+
+.perfil-menu {
+    color: #ffffff;
+}
+
+.perfil-menu span {
+    color: rgba(255, 255, 255, .82);
+}
+
+.perfil-menu a {
+    color: #ffffff;
+}
+
+.perfil-menu a:hover {
+    color: #b5f5ef;
+}
+
+
+/* CARTÕES E PAINÉIS */
+
+.card.glass3d,
+.progresso-geral.glass3d,
+.mapa-progresso.glass3d,
+.envio-certificado.glass3d {
+    background: transparent;
+    color: #ffffff;
+}
+
+
+/* TEXTOS DOS CARTÕES */
+
+.card h3 {
+    color: rgba(255, 255, 255, .82);
+}
+
+.card strong {
+    color: #ffffff;
+}
+
+
+/* BARRA DE PROGRESSO */
+
+.barra-progresso {
+    background: rgba(255, 255, 255, .18);
+
+    box-shadow:
+        inset 0 2px 5px rgba(23, 60, 101, .15);
+}
+
+.barra-progresso div {
+    background: linear-gradient(
+        90deg,
+        #2f7de1,
+        #4fd1c5
+    );
+}
+
+
+/* MAPA DE PROGRESSO */
+
+.mapa-progresso h3 {
+    color: #ffffff;
+}
+
+.mapa-progresso > p,
+.legenda-mapa {
+    color: rgba(255, 255, 255, .82);
+}
+
+
+/* CÍRCULO CENTRAL */
+
+.progresso-circular {
+    background: rgba(255, 255, 255, .55);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border-color: rgba(255, 255, 255, .8);
+
+    color: #173c65;
+
+    box-shadow:
+        0 8px 20px rgba(23, 60, 101, .18),
+        inset 0 2px 5px rgba(255, 255, 255, .5);
+}
+
+
+/* LINHAS DO MAPA */
+
+.conexoes-mapa path:nth-child(1),
+.conexoes-mapa path:nth-child(2),
+.conexoes-mapa path:nth-child(3) {
+    stroke: rgba(255, 255, 255, .65);
+}
+
+
+/* CÁPSULAS DAS CATEGORIAS */
+
+.capsula {
+    background: rgba(255, 255, 255, .16);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-color: rgba(255, 255, 255, .35);
+
+    box-shadow:
+        0 5px 15px rgba(23, 60, 101, .15),
+        inset 0 1px 3px rgba(255, 255, 255, .35);
+}
+
+.capsula h3,
+.capsula strong {
+    color: #ffffff;
+}
+
+.capsula small {
+    color: rgba(255, 255, 255, .82);
+}
+
+
+/* MINHAS ATIVIDADES */
+
+.envio-certificado h3 {
+    color: #ffffff;
+}
+
+.envio-certificado p {
+    color: rgba(255, 255, 255, .82);
+}
+
+.envio-certificado a {
+    color: #ffffff;
+}
+
+.envio-certificado a:hover {
+    color: #b5f5ef;
+}
+
+
+.fundo .orbe {
+    animation: none;
+}
+
+/* ======================================= */
+/* NOVA ORGANIZAÇÃO - MINHAS ATIVIDADES     */
+/* ======================================= */
+
+#minhas-atividades {
+    padding: 25px;
+    border-radius: 22px;
+}
+
+/* CABEÇALHO DA SEÇÃO */
+
+.cabecalho-atividades {
+    margin-bottom: 20px;
+}
+
+.cabecalho-atividades h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.subtitulo-atividades {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* INFORMAÇÕES SOBRE O CURSO */
+
+.situacao-curso {
+    background: rgba(255, 255, 255, .12);
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 12px;
+
+    padding: 14px 16px;
+    margin-bottom: 20px;
+}
+
+#situacaoCurso {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ORGANIZAÇÃO DA LISTA */
+
+.lista-atividades-aluno {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* CARTÃO INDIVIDUAL DA ATIVIDADE */
+
+.atividade-aluno {
+    background: rgba(255, 255, 255, .12);
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .25),
+        0 5px 15px rgba(23, 60, 101, .12);
+}
+
+/* CABEÇALHO DO CARTÃO */
+
+.atividade-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.atividade-cabecalho h4 {
+    color: #ffffff;
+    font-size: 19px;
+    margin-bottom: 6px;
+
+    overflow-wrap: anywhere;
+}
+
+.atividade-categoria {
+    font-size: 13px;
+}
+
+/* IDENTIFICAÇÃO DO STATUS */
+
+.status-atividade {
+    display: inline-block;
+
+    padding: 7px 15px;
+    border-radius: 30px;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+/* STATUS PENDENTE */
+
+.status-atividade.pendente {
+    background: rgba(150, 112, 35, .85);
+}
+
+/* STATUS APROVADO */
+
+.status-atividade.aprovado {
+    background: rgba(28, 125, 83, .85);
+}
+
+/* STATUS REPROVADO */
+
+.status-atividade.reprovado {
+    background: rgba(180, 55, 70, .85);
+}
+
+/* ORGANIZAÇÃO DAS HORAS */
+
+.atividade-horas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, .30);
+}
+
+/* CARTÕES DAS HORAS */
+
+.atividade-hora {
+    background: rgba(255, 255, 255, .08);
+
+    padding: 14px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, .20);
+}
+
+.atividade-hora span {
+    display: block;
+
+    font-size: 13px;
+    color: rgba(255, 255, 255, .85);
+
+    margin-bottom: 8px;
+}
+
+.atividade-hora strong {
+    display: block;
+
+    font-size: 26px;
+    color: #ffffff;
+}
+
+/* JUSTIFICATIVA DO COORDENADOR */
+
+.atividade-justificativa {
+    margin-top: 18px;
+    padding: 15px;
+
+    background: rgba(255, 255, 255, .10);
+
+    border-left: 3px solid #efabb7;
+    border-radius: 10px;
+
+    overflow-wrap: anywhere;
+}
+
+.atividade-justificativa strong {
+    display: block;
+
+    color: #ffffff;
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+.atividade-justificativa p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* POSICIONAMENTO DO BOTÃO DE ENVIO */
+
+.acoes-atividades {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 22px;
+}
+
+/* BOTÃO ENVIAR NOVA ATIVIDADE */
+
+.envio-certificado .botao-nova-atividade {
+    display: inline-block;
+
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+
+    padding: 14px 22px;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+.envio-certificado .botao-nova-atividade:hover {
+    background: rgba(255, 255, 255, .30);
+
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+.envio-certificado .botao-nova-atividade:active {
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+/* FOCO PELO TECLADO */
+
+.botao-nova-atividade:focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 500px) {
+
+    #minhas-atividades {
+        padding: 18px;
+    }
+
+    .atividade-aluno {
+        padding: 15px;
+    }
+
+    .atividade-horas {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes-atividades {
+        justify-content: center;
+    }
+
+    .botao-nova-atividade {
+        width: 100%;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .envio-certificado .botao-nova-atividade {
+        transition: none;
+    }
+
+    .envio-certificado .botao-nova-atividade:hover,
+    .envio-certificado .botao-nova-atividade:active {
+        transform: none;
+    }
+}

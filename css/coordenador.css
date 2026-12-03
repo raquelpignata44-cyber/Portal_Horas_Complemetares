@@ -1,0 +1,612 @@
+/* REMOVE OS ESPAÇAMENTOS PADRÕES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO DA PÁGINA */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eef5;
+
+    min-height: 100vh;
+    color: #173c65;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background: transparent;
+
+    color: #ffffff;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid rgba(255, 255, 255, .25);
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+/* BOTÃO DE SAIR */
+
+.cabecalho a {
+    display: inline-block;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 10px 22px;
+}
+
+/* ÁREA PRINCIPAL */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* BOAS-VINDAS */
+
+.boas-vindas {
+    margin-bottom: 30px;
+}
+
+.boas-vindas h2 {
+    color: #173c65;
+    margin-bottom: 10px;
+}
+
+.boas-vindas p {
+    color: #3f5a7a;
+}
+
+/* ORGANIZAÇÃO DOS INDICADORES */
+
+.resumo {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+/* CARTÕES DOS INDICADORES */
+
+.cartao {
+    background: transparent;
+
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, .25);
+}
+
+.cartao h3 {
+    color: rgba(255, 255, 255, .92);
+
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.cartao p {
+    color: #ffffff;
+
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* ÁREA DE SOLICITAÇÕES */
+
+.solicitacoes {
+    background: transparent;
+
+    padding: 25px;
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, .25);
+}
+
+.solicitacoes h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.solicitacoes p {
+    color: rgba(255, 255, 255, .92);
+}
+
+/* CARTÕES INDIVIDUAIS DAS SOLICITAÇÕES */
+
+.cartao-solicitacao {
+    background: rgba(255, 255, 255, .12);
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 18px;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    box-shadow:
+        0 5px 15px rgba(23, 60, 101, .15),
+        inset 0 1px 3px rgba(255, 255, 255, .30);
+}
+
+.cartao-solicitacao h3 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.cartao-solicitacao p {
+    color: rgba(255, 255, 255, .92);
+    margin-bottom: 10px;
+}
+
+/* DETALHES DAS SOLICITAÇÕES */
+
+.detalhes-solicitacao {
+    margin-top: 20px;
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(255, 255, 255, .35);
+}
+
+.detalhes-solicitacao h4 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.detalhes-solicitacao p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* LINKS DOS CERTIFICADOS */
+
+.solicitacoes a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+
+    transition: color .25s ease;
+}
+
+.solicitacoes a:hover {
+    color: #b5f5ef;
+}
+
+/* ================================= */
+/* PADRÃO DOS BOTÕES LIQUID GLASS    */
+/* ================================= */
+
+.cabecalho a,
+.botao-aprovar,
+.botao-rejeitar,
+.modal-conteudo button {
+
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+.cabecalho a:hover,
+.botao-aprovar:hover,
+.botao-rejeitar:hover,
+.modal-conteudo button:hover {
+
+    background: rgba(255, 255, 255, .30);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+.cabecalho a:active,
+.botao-aprovar:active,
+.botao-rejeitar:active,
+.modal-conteudo button:active {
+
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+/* FOCO PELO TECLADO */
+
+.cabecalho a:focus-visible,
+.botao-aprovar:focus-visible,
+.botao-rejeitar:focus-visible,
+.modal-conteudo button:focus-visible {
+
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+/* DIMENSÕES DOS BOTÕES DE AVALIAÇÃO */
+
+.botao-aprovar,
+.botao-rejeitar {
+    padding: 12px 22px;
+    font-size: 14px;
+
+    margin: 10px 8px 0 0;
+}
+
+/* BOTÕES VERDES - APROVAÇÃO */
+
+.botao-aprovar,
+#modalConfirmar.aprovar {
+    background: rgba(28, 125, 83, .75);
+}
+
+.botao-aprovar:hover,
+#modalConfirmar.aprovar:hover {
+    background: rgba(38, 155, 103, .85);
+}
+
+.botao-aprovar:active,
+#modalConfirmar.aprovar:active {
+    background: rgba(25, 110, 70, .85);
+}
+
+/* BOTÕES VERMELHOS - REJEIÇÃO */
+
+.botao-rejeitar,
+#modalConfirmar.rejeitar {
+    background: rgba(180, 55, 70, .75);
+}
+
+.botao-rejeitar:hover,
+#modalConfirmar.rejeitar:hover {
+    background: rgba(210, 75, 90, .85);
+}
+
+.botao-rejeitar:active,
+#modalConfirmar.rejeitar:active {
+    background: rgba(155, 40, 55, .85);
+}
+
+/* ================================= */
+/* JANELAS PERSONALIZADAS - MODAIS   */
+/* ================================= */
+
+/* FUNDO ATRÁS DA JANELA */
+
+.modal {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    background: rgba(25, 35, 60, .30);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* EXIBE A JANELA */
+
+.modal.ativo {
+    display: flex;
+}
+
+/* CARTÃO LIQUID GLASS DA JANELA */
+
+.modal-conteudo {
+    background: transparent;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 35px;
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, .35);
+
+    color: #ffffff;
+    text-align: center;
+}
+
+/* TÍTULOS DAS JANELAS */
+
+.modal-conteudo h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+/* TEXTOS DAS JANELAS */
+
+.modal-conteudo p {
+    color: rgba(255, 255, 255, .92);
+
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+
+.modal-conteudo input,
+.modal-conteudo textarea {
+    width: 100%;
+
+    background: rgba(255, 255, 255, .55);
+    color: #173c65;
+
+    padding: 14px;
+    margin-bottom: 15px;
+
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+
+    outline: none;
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+/* CAMPO DA JUSTIFICATIVA */
+
+.modal-conteudo textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* TEXTOS DE ORIENTAÇÃO */
+
+.modal-conteudo input::placeholder,
+.modal-conteudo textarea::placeholder {
+    color: #6b84a3;
+}
+
+/* CAMPOS SELECIONADOS */
+
+.modal-conteudo input:focus,
+.modal-conteudo textarea:focus {
+    background: rgba(255, 255, 255, .8);
+    border-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(47, 125, 225, .45);
+}
+
+/* ORGANIZAÇÃO DOS BOTÕES DA JANELA */
+
+.modal-botoes {
+    display: flex;
+    gap: 12px;
+}
+
+.modal-conteudo button {
+    flex: 1;
+
+    padding: 14px;
+    font-size: 15px;
+}
+
+/* BOTÃO CONTINUAR */
+
+#mensagemFechar {
+    width: 100%;
+}
+
+/* MENSAGENS DE ERRO */
+
+#modalErro {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#modalErro:empty {
+    display: none;
+}
+
+/* ÍCONE DE CONFIRMAÇÃO */
+
+#mensagemIcone {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* MANTÉM OS ORBES ESTÁTICOS */
+
+.fundo .orbe {
+    animation: none;
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cabecalho a,
+    .botao-aprovar,
+    .botao-rejeitar,
+    .modal-conteudo button {
+        transition: none;
+    }
+
+    .cabecalho a:hover,
+    .cabecalho a:active,
+    .botao-aprovar:hover,
+    .botao-aprovar:active,
+    .botao-rejeitar:hover,
+    .botao-rejeitar:active,
+    .modal-conteudo button:hover,
+    .modal-conteudo button:active {
+        transform: none;
+    }
+}
+
+/* BOTÃO VER CERTIFICADO */
+
+.botao-certificado {
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+
+    padding: 12px 22px;
+    margin: 10px 8px 0 0;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+.botao-certificado:hover {
+    background: rgba(255, 255, 255, .30);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+.botao-certificado:active {
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+
+.botao-certificado:focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .botao-certificado {
+        transition: none;
+    }
+
+    .botao-certificado:hover,
+    .botao-certificado:active {
+        transform: none;
+    }
+}
+
+/* BOTÃO VER CERTIFICADO */
+
+.cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar) {
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+
+    padding: 12px 22px;
+    margin: 10px 8px 0 0;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar):hover {
+    background: rgba(255, 255, 255, .30);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+
+.cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar):active {
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+
+.cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar):focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar) {
+        transition: none;
+    }
+
+    .cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar):hover,
+    .cartao-solicitacao button:not(.botao-aprovar):not(.botao-rejeitar):active {
+        transform: none;
+    }
+}

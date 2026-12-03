@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil do Estudante - Certifly</title>
+
+    <link rel="stylesheet" href="css/perfil.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+
+<body>
+
+    <!-- Fundo Liquid Glass -->
+
+    <div class="fundo" aria-hidden="true">
+        <div class="orbe orbe-1"></div>
+        <div class="orbe orbe-2"></div>
+        <div class="orbe orbe-3"></div>
+    </div>
+
+    <div class="container glass3d">
+
+        <h1>Certifly</h1>
+
+        <h2>Perfil do Estudante</h2>
+
+        <section class="dados-estudante">
+
+            <p>
+                <strong>Nome:</strong>
+                <span id="nome"></span>
+            </p>
+
+            <p>
+                <strong>Matrícula:</strong>
+                <span id="matricula"></span>
+            </p>
+
+            <p>
+                <strong>Curso:</strong>
+                <span id="curso"></span>
+            </p>
+
+            <p>
+                <strong>E-mail:</strong>
+                <span id="email"></span>
+            </p>
+
+            <p>
+                <strong>Horas complementares exigidas:</strong>
+                <span id="horasExigidas"></span>h
+            </p>
+
+        </section>
+
+        <div class="acoes-perfil">
+
+            <button onclick="window.location.href='registro-atividades/registro-atividades.html'">
+                Registrar atividade
+            </button>
+
+            <button onclick="location.href='dashboard.html'">
+                Voltar ao painel
+            </button>
+
+            <button id="btnSair">
+                Sair
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/perfil.js"></script>
+
+</body>
+
+</html>

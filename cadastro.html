@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro - Certifly</title>
+
+    <link rel="stylesheet" href="css/perfil.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+
+<body>
+
+    <!-- Fundo Liquid Glass -->
+
+    <div class="fundo" aria-hidden="true">
+        <div class="orbe orbe-1"></div>
+        <div class="orbe orbe-2"></div>
+        <div class="orbe orbe-3"></div>
+    </div>
+
+    <main class="container glass3d">
+
+        <h1>Certifly</h1>
+
+        <h2>Cadastro do estudante</h2>
+
+        <form id="formCadastro" autocomplete="off">
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" required autocomplete="off">
+
+            <label for="matricula">Matrícula:</label>
+            <input type="text" id="matricula" required autocomplete="off">
+
+            <label for="email">E-mail institucional:</label>
+            <input type="email" id="email" required autocomplete="off">
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" required minlength="6" autocomplete="new-password">
+
+            <label for="curso">Curso:</label>
+
+            <select id="curso" required>
+
+                <option value="">Selecione seu curso</option>
+
+                <option value="Sistemas de Informação">
+                    Sistemas de Informação
+                </option>
+
+                <option value="Ciência da Computação">
+                    Ciência da Computação
+                </option>
+
+                <option value="Engenharia de Software">
+                    Engenharia de Software
+                </option>
+
+            </select>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <p>
+            Já possui cadastro?
+            <a href="login.html">Entrar</a>
+        </p>
+
+        <p id="mensagem"></p>
+
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/cadastro.js"></script>
+
+</body>
+
+</html>

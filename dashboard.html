@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal de Horas Complementares</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+
+<body>
+
+    <!-- Fundo Liquid Glass -->
+
+    <div class="fundo" aria-hidden="true">
+        <div class="orbe orbe-1"></div>
+        <div class="orbe orbe-2"></div>
+        <div class="orbe orbe-3"></div>
+    </div>
+
+    <!-- MENU LATERAL -->
+    <div class="layout-portal">
+
+        <aside class="menu-lateral glass3d">
+
+            <div class="logo-portal">
+                <img src="imagens/logo_UnDF.jpg" alt="Logo UnDF">
+
+                <h2>Horas Complementares</h2>
+                <span>PORTAL DO ESTUDANTE</span>
+            </div>
+
+            <nav class="navegacao">
+
+                <a href="dashboard.html" class="link-menu ativo">
+                    <span>▦</span>
+                    Painel
+                </a>
+
+                <a href="#minhas-atividades" class="link-menu">
+                    <span>▤</span>
+                    Minhas atividades
+                </a>
+
+                <a href="registro-atividades/registro-atividades.html" class="link-menu">
+                    <span>⊕</span>
+                    Enviar atividade
+                </a>
+
+                <a href="informacoes/informacoes.html" class="link-menu">
+                    <span>▣</span>
+                    Informações
+                </a>
+
+            </nav>
+
+            <div class="perfil-menu">
+                <strong id="nomeAluno">Aluno(a)</strong>
+                <span>Portal UnDF</span>
+                <a href="perfil.html">Meu perfil</a>
+                <a href="login.html" id="sair">Sair</a>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="conteudo-principal">
+
+            <section class="dashbord-aluno">
+
+                <h2> Progresso de Horas</h2>
+
+                <p>Acompanhe sua evolução nas horas complementares.</p>
+
+
+                <!-- RESUMO DAS HORAS -->
+                <div class="resumo-horas">
+
+                    <div class="card glass3d">
+                        <h3>Horas exigidas</h3>
+                        <strong id="horasExigidas">300 horas</strong>
+                    </div>
+
+                    <div class="card glass3d">
+                        <h3>Horas aprovadas</h3>
+                        <strong id="horasAprovadas">0 horas</strong>
+                    </div>
+
+                    <div class="card glass3d">
+                        <h3>Horas pendentes</h3>
+                        <strong id="horasPendentes">0 horas</strong>
+                    </div>
+
+                    <div class="card glass3d">
+                        <h3>Horas restantes</h3>
+                        <strong id="horasRestantes">300 horas</strong>
+                    </div>
+
+                </div>
+
+
+                <!-- PROGRESSO GERAL -->
+                <div class="progresso-geral glass3d">
+
+                    <h3>Progresso geral</h3>
+
+                    <strong id="progressoTexto">0% concluído</strong>
+
+                    <div class="barra-progresso">
+                        <div id="barraGeral"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- MAPA DE PROGRESSO -->
+                <section class="mapa-progresso glass3d">
+
+                    <h3>Mapa de Progresso</h3>
+
+                    <p>Acompanhe sua evolução nas horas complementares.</p>
+
+                    <div class="mapa-container">
+
+                        <!-- LINHAS DO MAPA -->
+                        <svg class="conexoes-mapa"
+                             viewBox="0 0 700 300"
+                             preserveAspectRatio="none">
+
+                            <path d="M 188 150 L 230 150 L 270 57 L 294 57"
+                                  stroke="#9BCB37"/>
+
+                            <path d="M 188 150 L 294 150"
+                                  stroke="#25C5A5"/>
+
+                            <path d="M 188 150 L 230 150 L 270 243 L 294 243"
+                                  stroke="#36B8D6"/>
+
+                        </svg>
+
+
+                        <!-- PROGRESSO CENTRAL -->
+                        <div class="progresso-circular">
+
+                            <span>PROGRESSO GERAL</span>
+
+                            <strong id="percentualGeral">0%</strong>
+
+                            <small id="totalAprovado">0h / 300h</small>
+
+                        </div>
+
+
+                        <!-- CATEGORIAS -->
+                        <div class="categorias-mapa">
+
+                            <div class="capsula ensino">
+                                <h3>ENSINO</h3>
+                                <strong id="mapaHorasEnsino">0h / 100h</strong>
+                                <small id="mapaPercentualEnsino">0% concluído</small>
+                            </div>
+
+                            <div class="capsula pesquisa">
+                                <h3>PESQUISA</h3>
+                                <strong id="mapaHorasPesquisa">0h / 100h</strong>
+                                <small id="mapaPercentualPesquisa">0% concluído</small>
+                            </div>
+
+                            <div class="capsula extensao">
+                                <h3>EXTENSÃO</h3>
+                                <strong id="mapaHorasExtensao">0h / 100h</strong>
+                                <small id="mapaPercentualExtensao">0% concluído</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p class="legenda-mapa">
+                        Somente atividades aprovadas entram no cálculo.
+                    </p>
+
+                </section>
+
+
+                <!-- MINHAS ATIVIDADES -->
+
+<section class="envio-certificado glass3d" id="minhas-atividades">
+
+    <div class="cabecalho-atividades">
+
+        <h3>Minhas atividades</h3>
+
+        <p class="subtitulo-atividades">
+            Acompanhe suas solicitações e as avaliações do coordenador.
+        </p>
+
+    </div>
+
+    <div class="situacao-curso">
+        <p id="situacaoCurso"></p>
+    </div>
+
+    <!-- Lista de atividades cadastradas -->
+
+    <div id="listaAtividadesAluno" class="lista-atividades-aluno"></div>
+
+    <!-- Botão para cadastrar uma nova atividade -->
+
+    <div class="acoes-atividades">
+
+        <a href="registro-atividades/registro-atividades.html"
+           class="botao-nova-atividade">
+
+            + Enviar nova atividade
+
+        </a>
+
+    </div>
+
+</section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

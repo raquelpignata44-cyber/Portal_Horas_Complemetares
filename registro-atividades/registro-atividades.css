@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO DA PÁGINA */
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+
+    background: #e9eef5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARTÃO PRINCIPAL */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+
+    background: transparent;
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 22px;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.cabecalho h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    color: rgba(255, 255, 255, .92);
+    font-size: 15px;
+}
+
+/* ORGANIZAÇÃO DO FORMULÁRIO */
+
+#formAtividade {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+    min-width: 0;
+}
+
+.campo label {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, .55);
+    color: #173c65;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        background .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+/* CAMPOS SELECIONADOS */
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #ffffff;
+
+    background: rgba(255, 255, 255, .8);
+
+    box-shadow: 0 0 0 3px rgba(47, 125, 225, .45);
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #6b84a3;
+}
+
+/* CAMPO DE DESCRIÇÃO */
+
+.campo textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* OPÇÕES DAS CATEGORIAS */
+
+.campo select option {
+    color: #173c65;
+    background: #e9eef5;
+}
+
+/* DISTRIBUIÇÃO DOS CAMPOS */
+
+.grupo-campos {
+    display: flex;
+    gap: 20px;
+}
+
+.grupo-datas {
+    align-items: flex-start;
+}
+
+/* CAMPO DE CERTIFICADO */
+
+.campo-arquivo input {
+    padding: 10px;
+}
+
+/* BOTÃO DE SELECIONAR ARQUIVO */
+
+.campo-arquivo input::file-selector-button {
+    padding: 9px 13px;
+    margin-right: 12px;
+
+    border: 1px solid rgba(23, 60, 101, .20);
+    border-radius: 7px;
+
+    background: rgba(255, 255, 255, .45);
+    color: #173c65;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 3px 10px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+.campo-arquivo input::file-selector-button:hover {
+    background: rgba(255, 255, 255, .75);
+    transform: translateY(-3px);
+}
+
+.campo-arquivo input::file-selector-button:active {
+    transform: scale(.97);
+}
+
+/* PADRÃO DOS BOTÕES LIQUID GLASS */
+
+#formAtividade button,
+.botao-voltar,
+#fecharModalSucesso {
+
+    background: rgba(255, 255, 255, .18);
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .35),
+        0 5px 15px rgba(23, 60, 101, .15);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+/* MOVIMENTO AO PASSAR O MOUSE */
+
+#formAtividade button:hover,
+.botao-voltar:hover,
+#fecharModalSucesso:hover {
+
+    background: rgba(255, 255, 255, .30);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, .45),
+        0 5px 15px rgba(23, 60, 101, .20);
+}
+
+/* MOVIMENTO AO CLICAR */
+
+#formAtividade button:active,
+.botao-voltar:active,
+#fecharModalSucesso:active {
+
+    background: rgba(255, 255, 255, .12);
+
+    transform: scale(.97);
+}
+
+/* FOCO PELO TECLADO */
+
+#formAtividade button:focus-visible,
+.botao-voltar:focus-visible,
+#fecharModalSucesso:focus-visible {
+    outline: 3px solid #2f7de1;
+    outline-offset: 3px;
+}
+
+/* BOTÃO CADASTRAR ATIVIDADE */
+
+#formAtividade button {
+    align-self: flex-end;
+
+    padding: 14px 28px;
+    font-size: 15px;
+}
+
+/* BOTÃO VOLTAR AO PAINEL */
+
+.botao-voltar {
+    padding: 14px 28px;
+    margin-top: 15px;
+
+    font-size: 15px;
+}
+
+/* ================================= */
+/* JANELA DE CONFIRMAÇÃO DO CADASTRO */
+/* ================================= */
+
+/* FUNDO ATRÁS DA JANELA */
+
+.modal-sucesso {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    background: rgba(25, 35, 60, .30);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* EXIBE A JANELA */
+
+.modal-sucesso.ativo {
+    display: flex;
+}
+
+/* CARTÃO DA JANELA */
+
+.modal-sucesso-conteudo {
+    background: transparent;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 35px;
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, .35);
+
+    color: #ffffff;
+    text-align: center;
+}
+
+/* ÍCONE DE CONFIRMAÇÃO */
+
+.icone-sucesso {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+/* TÍTULO DA CONFIRMAÇÃO */
+
+.modal-sucesso-conteudo h2 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* MENSAGEM DE CONFIRMAÇÃO */
+
+.modal-sucesso-conteudo p {
+    color: rgba(255, 255, 255, .92);
+
+    font-size: 16px;
+    line-height: 1.5;
+
+    margin-bottom: 25px;
+}
+
+/* BOTÃO CONTINUAR */
+
+#fecharModalSucesso {
+    width: 100%;
+    padding: 14px;
+
+    font-size: 16px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    .grupo-campos {
+        flex-direction: column;
+    }
+
+    #formAtividade button {
+        width: 100%;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #formAtividade button,
+    .botao-voltar,
+    #fecharModalSucesso,
+    .campo-arquivo input::file-selector-button {
+        transition: none;
+    }
+
+    #formAtividade button:hover,
+    #formAtividade button:active,
+    .botao-voltar:hover,
+    .botao-voltar:active,
+    #fecharModalSucesso:hover,
+    #fecharModalSucesso:active,
+    .campo-arquivo input::file-selector-button:hover,
+    .campo-arquivo input::file-selector-button:active {
+        transform: none;
+    }
+}
